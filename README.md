@@ -16,7 +16,7 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 - [agents](https://github.com/maxexcloo/agents) holds the agent skills and guidance I use across my repositories.
 - [dotfiles](https://github.com/maxexcloo/dotfiles) sets up my Mac workstation with chezmoi and Mise.
 - [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
-- [homeassistant-beszel-integration](https://github.com/maxexcloo/homeassistant-beszel-integration) and [homeassistant-energy-locals-integration](https://github.com/maxexcloo/homeassistant-energy-locals-integration) are Home Assistant integrations I maintain.
+- [homeassistant-beszel-integration](https://github.com/maxexcloo/homeassistant-beszel-integration), [homeassistant-calm-integration](https://github.com/maxexcloo/homeassistant-calm-integration) and [homeassistant-energy-locals-integration](https://github.com/maxexcloo/homeassistant-energy-locals-integration) are Home Assistant integrations I maintain.
 - [esphome](https://github.com/maxexcloo/esphome) holds my ESPHome device configurations and custom components.
 - [trmnl-builds](https://github.com/maxexcloo/trmnl-builds) builds TRMNL e-ink firmware you can flash from the browser.
 - [bluemax](https://github.com/maxexcloo/bluemax) builds my custom Bazzite Deck image for gaming and a uCore image for homelab servers.
