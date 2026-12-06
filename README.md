@@ -13,6 +13,7 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 - [flylab](https://github.com/maxexcloo/flylab) runs outside monitoring for my homelab on Fly.io.
 - [images](https://github.com/maxexcloo/images) builds the container images I use from pinned upstream sources.
 - [studio](https://github.com/maxexcloo/studio) is my workspace for generating and refining images and videos, with multi-user accounts and MCP tools.
+- [radiance](https://github.com/maxexcloo/radiance) carries my patches on top of Radiance, an inference server for AMD GPUs.
 - [agents](https://github.com/maxexcloo/agents) holds the agent skills and guidance I use across my repositories.
 - [dotfiles](https://github.com/maxexcloo/dotfiles) sets up my Mac workstation with chezmoi and Mise.
 - [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
