@@ -12,7 +12,7 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 - [minilab](https://github.com/maxexcloo/minilab) is where I put small self-hosted apps.
 - [flylab](https://github.com/maxexcloo/flylab) runs outside monitoring for my homelab on Fly.io.
 - [images](https://github.com/maxexcloo/images) builds the container images I use from pinned upstream sources.
-- [studio](https://github.com/maxexcloo/studio) is my fork of the HEISS UI ComfyUI front end, with multi-user accounts and an MCP server.
+- [studio](https://github.com/maxexcloo/studio) is my workspace for generating and refining images and videos, with multi-user accounts and MCP tools.
 - [agents](https://github.com/maxexcloo/agents) holds the agent skills and guidance I use across my repositories.
 - [dotfiles](https://github.com/maxexcloo/dotfiles) sets up my Mac workstation with chezmoi and Mise.
 - [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
