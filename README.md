@@ -9,19 +9,11 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 ## Projects
 
 - [homelab](https://github.com/maxexcloo/homelab) and [kubelab](https://github.com/maxexcloo/kubelab) run my home network and Kubernetes clusters, built with OpenTofu and Flux.
-- [minilab](https://github.com/maxexcloo/minilab) is where I put small self-hosted apps.
-- [flylab](https://github.com/maxexcloo/flylab) runs outside monitoring for my homelab on Fly.io.
-- [images](https://github.com/maxexcloo/images) builds the container images I use from pinned upstream sources.
 - [studio](https://github.com/maxexcloo/studio) is my workspace for generating and refining images and videos, with multi-user accounts and MCP tools.
-- [radiance](https://github.com/maxexcloo/radiance) carries my patches on top of Radiance, an inference server for AMD GPUs.
+- [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
+- [homeassistant-beszel-integration](https://github.com/maxexcloo/homeassistant-beszel-integration) adds Beszel system monitoring to Home Assistant.
 - [agents](https://github.com/maxexcloo/agents) holds the agent skills and guidance I use across my repositories.
 - [dotfiles](https://github.com/maxexcloo/dotfiles) sets up my Mac and Linux machines with chezmoi and Mise.
-- [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
-- [homeassistant-beszel-integration](https://github.com/maxexcloo/homeassistant-beszel-integration), [homeassistant-calm-integration](https://github.com/maxexcloo/homeassistant-calm-integration) and [homeassistant-energy-locals-integration](https://github.com/maxexcloo/homeassistant-energy-locals-integration) are Home Assistant integrations I maintain.
-- [esphome](https://github.com/maxexcloo/esphome) holds my ESPHome device configurations and custom components.
-- [trmnl-builds](https://github.com/maxexcloo/trmnl-builds) builds TRMNL e-ink firmware you can flash from the browser.
-- [bluemax](https://github.com/maxexcloo/bluemax) builds my custom Bazzite Deck image for gaming and a uCore image for homelab servers.
-- [ios-jellystar](https://github.com/maxexcloo/ios-jellystar) is my experimental iOS 16 port to the Unihertz Jelly Star.
 
 ## GitHub Stats
 
