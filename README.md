@@ -25,7 +25,7 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 
 ### AI
 
-![Amazon SageMaker](https://flat.badgen.net/badge/icon/Amazon%20SageMaker/1A9C6E?label) ![Bifrost](https://flat.badgen.net/badge/icon/Bifrost/000000?label) ![Claude](https://flat.badgen.net/badge/icon/Claude/D97757?icon=claude&label) ![ComfyUI](https://flat.badgen.net/badge/icon/ComfyUI/172DD7?label) ![LibreChat](https://flat.badgen.net/badge/icon/LibreChat/000000?label) ![MCP](https://flat.badgen.net/badge/icon/MCP/000000?icon=modelcontextprotocol&label)
+![Amazon SageMaker](https://flat.badgen.net/badge/icon/Amazon%20SageMaker/1A9C6E?label) ![Bifrost](https://flat.badgen.net/badge/icon/Bifrost/000000?label) ![Claude](https://flat.badgen.net/badge/icon/Claude/D97757?icon=claude&label) ![LibreChat](https://flat.badgen.net/badge/icon/LibreChat/000000?label) ![MCP](https://flat.badgen.net/badge/icon/MCP/000000?icon=modelcontextprotocol&label) ![Radiance](https://flat.badgen.net/badge/icon/Radiance/172DD7?label)
 
 ### Cloud & Data
 
