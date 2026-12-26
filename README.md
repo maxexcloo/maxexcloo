@@ -10,7 +10,6 @@ Outside work, you’ll usually find me tinkering with my homelab and home networ
 
 - [homelab](https://github.com/maxexcloo/homelab) and [kubelab](https://github.com/maxexcloo/kubelab) run my home network and Kubernetes clusters, built with OpenTofu and Flux.
 - [studio](https://github.com/maxexcloo/studio) is my workspace for generating and refining images and videos, with multi-user accounts and MCP tools.
-- [tofusort](https://github.com/maxexcloo/tofusort) sorts and formats OpenTofu and Terraform files.
 - [homeassistant-beszel-integration](https://github.com/maxexcloo/homeassistant-beszel-integration) adds Beszel system monitoring to Home Assistant.
 - [agents](https://github.com/maxexcloo/agents) holds the agent skills and guidance I use across my repositories.
 - [dotfiles](https://github.com/maxexcloo/dotfiles) sets up my Mac and Linux machines with chezmoi and Mise.
